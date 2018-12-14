@@ -80,6 +80,7 @@ PWM controllers (Created PWM to control buzzers and mounters)
 Video of us playing the game: https://youtu.be/LAuHDq8CKpc
 Example of VGA game engine: https://youtu.be/0Lbl51jfVoc
 ![](https://i.imgur.com/4VcOSxyr.png)
+
 ![](https://github.com/alecamaracm/ECE287Project/blob/master/Capture2.PNG?raw=true
 
 ## **Citations:**
