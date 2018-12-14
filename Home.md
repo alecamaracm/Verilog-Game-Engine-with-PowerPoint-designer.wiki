@@ -83,5 +83,7 @@ Timings from VGA screen: https://timetoexplore.net/blog/video-timings-vga-720p-1
 PS2 controller:  http://www.eecg.toronto.edu/~jayar/ece241_08F/AudioVideoCores/ps2/ps2.htm  
  
 Flapping bird: http://pixeljoint.com/files/icons/full/__1055___1086___1083___1077___1090_100_100.gif
+C-sharp library used to read PowerPoint: GemBox Presentation (https://www.gemboxsoftware.com/presentation)
+
 ## **Videos and Pictures:**
 
