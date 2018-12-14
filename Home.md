@@ -76,6 +76,10 @@ VGA  (Created a protocol to communicate to the onboard chip)
 
 PWM controllers (Created PWM to control buzzers and mounters)
 
+## **Videos and Pictures:**
+https://youtu.be/LAuHDq8CKpc
+![](https://i.imgur.com/4VcOSxyr.png)
+![](https://github.com/alecamaracm/ECE287Project/blob/master/Capture2.PNG?raw=true)
 
 ## **Citations:**
 Timings from VGA screen: https://timetoexplore.net/blog/video-timings-vga-720p-1080p
@@ -90,7 +94,3 @@ Heart image: https://static.planetminecraft.com/files/resource_media/screenshot/
 
 All images in "Engine test" are from the internet and are subject to copyright. 
 
-## **Videos and Pictures:**
-https://youtu.be/LAuHDq8CKpc
-![](https://i.imgur.com/4VcOSxyr.png)
-![](https://github.com/alecamaracm/ECE287Project/blob/master/Capture2.PNG?raw=true)
