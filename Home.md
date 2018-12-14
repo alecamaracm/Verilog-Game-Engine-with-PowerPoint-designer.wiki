@@ -77,7 +77,7 @@ VGA  (Created a protocol to communicate to the onboard chip)
 PWM controllers (Created PWM to control buzzers and mounters)
 
 ## **Videos and Pictures:**
-https://youtu.be/LAuHDq8CKpc
+Video of us playing the game: https://youtu.be/LAuHDq8CKpc
 ![](https://i.imgur.com/4VcOSxyr.png)
 ![](https://github.com/alecamaracm/ECE287Project/blob/master/Capture2.PNG?raw=true)
 
