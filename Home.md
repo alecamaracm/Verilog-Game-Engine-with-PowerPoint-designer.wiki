@@ -30,7 +30,7 @@ Another problem we ran into was screen tearing. This happened when an object is 
 We were able to find a library in c-sharp that reads PowerPoints and gives the properties of each shape and pictures. This was the starting point of our project. We now could write a program that would copy a side from PowerPoint into Verilog. However, this program can only support up to 5 PowerPoint slides or it will not run.
 
 ## **Useful Tags for PowerPoint:**
-Supported Tags  	Operation of tag
+Supported Tags  and	Operation of tag
 
 [NAME=______];   	Gives the object a name. This is need on all objects and pictures
 
