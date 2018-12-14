@@ -83,6 +83,7 @@ Video of us playing the game: https://youtu.be/LAuHDq8CKpc
 
 ## **Citations:**
 Timings from VGA screen: https://timetoexplore.net/blog/video-timings-vga-720p-1080p
+Example of VGA game engine: https://youtu.be/0Lbl51jfVoc
 
 PS2 controller:  http://www.eecg.toronto.edu/~jayar/ece241_08F/AudioVideoCores/ps2/ps2.htm  
  
