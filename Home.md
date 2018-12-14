@@ -81,9 +81,10 @@ Video of us playing the game: https://youtu.be/LAuHDq8CKpc
 ![](https://i.imgur.com/4VcOSxyr.png)
 ![](https://github.com/alecamaracm/ECE287Project/blob/master/Capture2.PNG?raw=true)
 
+Example of VGA game engine: https://youtu.be/0Lbl51jfVoc
+
 ## **Citations:**
 Timings from VGA screen: https://timetoexplore.net/blog/video-timings-vga-720p-1080p
-Example of VGA game engine: https://youtu.be/0Lbl51jfVoc
 
 PS2 controller:  http://www.eecg.toronto.edu/~jayar/ece241_08F/AudioVideoCores/ps2/ps2.htm  
  
