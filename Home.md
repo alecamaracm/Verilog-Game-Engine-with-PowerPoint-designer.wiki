@@ -68,8 +68,6 @@ PS2-port (Created implication to use a ps2 keyboard and mouse)
 
 PNG files  (Loading PNG file; size reduction, color bit compression, ram storage format)  
 
-UART (Created implication to communicate to an Arduino)
-
 PowerPoint (Loading PowerPoint slides)
 
 VGA  (Created a protocol to communicate to the onboard chip)
